@@ -1,0 +1,12 @@
+{
+    "keys": [
+        {
+            "kty": "RSA",
+            "use": "sig",
+            "alg": "RS256",
+            "kid": "snf-central-intake-np-01",
+            "n": "zEmejJj_KtUvCvAO1tLAinXKubK3HhbU9ZZq-3SqAGGyv769j39PGZyCDddRoQSHbJLQ_YYA5_9_qD-98sQ08r7fqUnCJ3C4QSZa9lOKz-nz7Oj7q3Mo2dGg_MmPYIhliVX0TkLfu1pceEjLzJZ1WAYSvMTCXs0sjlhclc0oPyJBimSxSw-caW6ma0CRaYeKoukNZL-bHXdss04Ymq8Wh9Qs6WLgDV0DenBp1z787aa_z3zqgCMDv3NH1uewxAXo63VTIY13-1ZXI8G-kSYkvcC6AemS3zKx0jFIgEIjAA6bdncb9g_lLXZSMPB492usmZ5zaChU-QFiDJianJqVfw",
+            "e": "AQAB"
+        }
+    ]
+}
